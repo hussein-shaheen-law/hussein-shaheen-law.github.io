@@ -575,6 +575,33 @@ h2{font-size:clamp(22px,2.6vw,34px);line-height:1.5}
 .hcontact a,a[href^="tel:"],a[href^="https://wa.me/"]{display:inline-flex;align-items:center;min-height:44px}
 .site-foot a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:700px){.office img{aspect-ratio:1000/1047}}
+
+/* language switcher */
+.langswitch{position:relative;display:flex;justify-content:flex-end;align-items:center;margin:0 0 6px}
+.langbtn{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 2px;background:none;border:0;color:rgba(244,241,234,.82);font-family:var(--sans);font-size:11px;font-weight:400;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;-webkit-appearance:none;appearance:none}
+.langbtn:hover,.langbtn:focus-visible{color:var(--gold);outline:none}
+.langbtn .chev{display:block;transition:transform .22s ease;opacity:.85}
+.langbtn[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.langpanel{position:absolute;top:100%;left:50%;width:100vw;transform:translateX(-50%);z-index:90;overflow:hidden;max-height:0;opacity:0;background:#0B1520;border-bottom:1px solid rgba(169,136,78,.45);box-shadow:0 24px 48px rgba(0,0,0,.45);transition:max-height .24s ease,opacity .18s ease}
+.langpanel.open{max-height:420px;opacity:1}
+.langlist{list-style:none;margin:0;padding:6px 0;display:flex;flex-direction:column}
+.langlist li{margin:0;padding:0}
+.langlist .nm{flex:1;min-width:0}
+.langlist a,.langlist .cur{display:flex;align-items:center;gap:14px;min-height:48px;padding:0 22px;color:rgba(244,241,234,.86);text-decoration:none;font-family:var(--sans);font-size:15px;letter-spacing:.01em;border-bottom:1px solid rgba(244,241,234,.07)}
+.langlist li:last-child a,.langlist li:last-child .cur{border-bottom:0}
+.langlist .flag{font-size:17px;line-height:1;width:22px;text-align:center}
+.langlist .tick{color:var(--gold);font-size:13px;line-height:1}
+.langlist a:hover,.langlist a:focus-visible{background:rgba(169,136,78,.13);color:#FBF9F4;outline:none}
+.langlist .cur{color:var(--gold)}
+@media(min-width:760px){
+  .langlist{flex-direction:row;justify-content:center;gap:2px;padding:10px 0;flex-wrap:wrap}
+  .langlist a,.langlist .cur{min-height:44px;padding:0 16px;border-bottom:0;font-size:13.5px}
+  .langlist li+li a,.langlist li+li .cur{position:relative}
+  .langlist li+li a::before,.langlist li+li .cur::before{content:"";position:absolute;left:0;top:50%;height:14px;width:1px;margin-top:-7px;background:rgba(244,241,234,.14)}
+  .langpanel.open{max-height:140px}
+}
+@media(prefers-reduced-motion:reduce){.langbtn .chev,.langpanel{transition:none}}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LegalService","@id":"https://hussein-shaheen-law.github.io/#legalservice","name":"Hussein Shaheen Law Office","alternateName":"مكتب حسين شاهين للمحاماة","url":"https://hussein-shaheen-law.github.io/","image":"https://hussein-shaheen-law.github.io/assets/img/og-1200x630.jpg","telephone":"+201096674050","email":"husseinshaheenlaw@gmail.com","areaServed":[{"@type":"City","name":"Damietta"},{"@type":"Country","name":"Egypt"}],"address":{"@type":"PostalAddress","addressLocality":"Damietta","addressCountry":"EG"},"sameAs":["https://www.linkedin.com/in/hussein-shaheen-law","https://lawzana.com/lawyer/hussein-shaheen-law-office"],"employee":{"@id":"https://hussein-shaheen-law.github.io/#attorney"},"logo":{"@type":"ImageObject","url":"https://hussein-shaheen-law.github.io/assets/img/og-1200x630.jpg","width":1200,"height":630},"contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+201096674050","email":"husseinshaheenlaw@gmail.com","availableLanguage":["en","ar","pl","zh"]}},{"@type":"Person","@id":"https://hussein-shaheen-law.github.io/#attorney","name":"Hussein Refat Shaheen","jobTitle":"Lawyer","worksFor":{"@id":"https://hussein-shaheen-law.github.io/#legalservice"},"memberOf":{"@type":"Organization","name":"Egyptian Bar Association"},"knowsLanguage":["ar","en"]},{"@type":"BreadcrumbList","@id":"https://hussein-shaheen-law.github.io/zh/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://hussein-shaheen-law.github.io/zh/"}]}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"zh-Hans","mainEntity":[{"@type":"Question","name":"整个过程要多久？","acceptedAnswer":{"@type":"Answer","text":"分阶段：实地核查五个工作日内出具书面报告，催告至少五天，支付令最多三天。诉讼与执行按法院排期与债务人财产状况，通常以月计，复杂案件以年计。"}},{"@type":"Question","name":"需要准备哪些文件？","acceptedAnswer":{"@type":"Answer","text":"合同或订单、发票、提单、对账确认、往来邮件与催款记录。如果已经有判决或仲裁裁决，需要正本与经认证的阿拉伯语译本。"}},{"@type":"Question","name":"费用怎么计算？","acceptedAnswer":{"@type":"Answer","text":"实地核查按每个委托单独书面报价，并需预付；追收按实际回收的金额收取佣金，无需预付。"}},{"@type":"Question","name":"找不到债务人怎么办？","acceptedAnswer":{"@type":"Answer","text":"核查报告会写明该地址上是否有这家企业、它是否仍在经营。找不到就如实报告，由您决定是否继续。"}},{"@type":"Question","name":"债务人提出异议会怎样？","acceptedAnswer":{"@type":"Answer","text":"支付令被债务人异议后，案件转入普通诉讼，由埃及法院审理。"}},{"@type":"Question","name":"可以用中文沟通吗？","acceptedAnswer":{"@type":"Answer","text":"埃及境内的程序以阿拉伯语办理，与您的往来可以用英语，文书按埃及法院的要求以阿拉伯语提交。"}}]}</script>
@@ -583,14 +610,22 @@ h2{font-size:clamp(22px,2.6vw,34px);line-height:1.5}
 
 <header class="hero">
   <div class="wrap">
-    <div class="langbar">
-      <span class="lang-cur" lang="zh">中文</span>
-      <span class="lang-sep" aria-hidden="true">|</span>
-      <a dir="ltr" href="../" hreflang="en" lang="en">EN</a>
-      <span class="lang-sep" aria-hidden="true">|</span>
-      <a href="../ar/" hreflang="ar" lang="ar">عربي</a>
-      <span class="lang-sep" aria-hidden="true">|</span>
-      <a href="https://hussein-shaheen-law.github.io/pl/" hreflang="pl" lang="pl">PL</a>
+    <div class="langswitch">
+      <button class="langbtn" id="langbtn" type="button" aria-expanded="false" aria-controls="langpanel" aria-haspopup="true">
+        <span class="langbtn-label">中文</span>
+        <svg class="chev" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3.5 6L8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="langpanel" id="langpanel" role="region" aria-label="Language">
+        <ul class="langlist">
+          <li><span class="cur" aria-current="true"><span class="flag" aria-hidden="true">🇨🇳</span><span class="nm">中文</span><span class="tick" aria-hidden="true">✓</span></span></li>
+          <li><a href="../" hreflang="en" lang="en"><span class="flag" aria-hidden="true">🇬🇧</span><span class="nm">English</span></a></li>
+          <li><a href="../ar/" hreflang="ar" lang="ar"><span class="flag" aria-hidden="true">🇪🇬</span><span class="nm">العربية</span></a></li>
+          <li><a href="https://hussein-shaheen-law.github.io/pl/" hreflang="pl" lang="pl"><span class="flag" aria-hidden="true">🇵🇱</span><span class="nm">Polski</span></a></li>
+          <li><a href="https://hussein-shaheen-law.github.io/fr/" hreflang="fr" lang="fr"><span class="flag" aria-hidden="true">🇫🇷</span><span class="nm">Français</span></a></li>
+          <li><a href="https://hussein-shaheen-law.github.io/ru/" hreflang="ru" lang="ru"><span class="flag" aria-hidden="true">🇷🇺</span><span class="nm">Русский</span></a></li>
+          <li><a href="https://hussein-shaheen-law.github.io/es/" hreflang="es" lang="es"><span class="flag" aria-hidden="true">🇪🇸</span><span class="nm">Español</span></a></li>
+        </ul>
+      </div>
     </div>
 
     <div class="masthead">
@@ -924,5 +959,17 @@ h2{font-size:clamp(22px,2.6vw,34px);line-height:1.5}
 
 </main>
 
+
+<script>
+(function(){
+  var b=document.getElementById('langbtn'),p=document.getElementById('langpanel');
+  if(!b||!p)return;
+  function set(o){b.setAttribute('aria-expanded',o?'true':'false');p.classList.toggle('open',o);}
+  b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();set(b.getAttribute('aria-expanded')!=='true');});
+  document.addEventListener('click',function(e){if(!p.contains(e.target)&&!b.contains(e.target))set(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'||e.key==='Esc')set(false);});
+  p.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+})();
+</script>
 </body>
 </html>
