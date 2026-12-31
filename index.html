@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0E1B2A">
 <title>Legal work, field verification and collection in Egypt</title>
-<meta name="description" content="An Egyptian law office in Damietta for clients outside Egypt: legal work before the courts, field verification and collection. Bar no. 353466.">
+<meta name="description" content="An Egyptian law office working across Egypt for clients outside it: legal work, field verification and collection in every governorate. Bar no. 353466.">
 <link rel="canonical" href="https://hussein-shaheen-law.github.io/">
 <link rel="alternate" hreflang="en" href="https://hussein-shaheen-law.github.io/">
 <link rel="alternate" hreflang="ar" href="https://hussein-shaheen-law.github.io/ar/">
@@ -17,7 +17,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hussein Shaheen Law Office">
 <meta property="og:title" content="Legal work, field verification and collection in Egypt">
-<meta property="og:description" content="An Egyptian law office in Damietta for clients outside Egypt: legal work before the courts, field verification and collection. Bar no. 353466.">
+<meta property="og:description" content="An Egyptian law office working across Egypt for clients outside it: legal work, field verification and collection in every governorate. Bar no. 353466.">
 <meta property="og:url" content="https://hussein-shaheen-law.github.io/">
 <meta property="og:image" content="https://hussein-shaheen-law.github.io/assets/img/og-1200x630.jpg">
 <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
 <meta property="og:locale:alternate" content="ar_EG">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Legal work, field verification and collection in Egypt">
-<meta name="twitter:description" content="An Egyptian law office in Damietta for clients outside Egypt: legal work before the courts, field verification and collection. Bar no. 353466.">
+<meta name="twitter:description" content="An Egyptian law office working across Egypt for clients outside it: legal work, field verification and collection in every governorate. Bar no. 353466.">
 <meta name="twitter:image" content="https://hussein-shaheen-law.github.io/assets/img/og-1200x630.jpg">
 <meta name="twitter:image:alt" content="Hussein Shaheen Law Office, Damietta, Egypt">
 <link rel="preload" href="assets/fonts/en-cormorant-garamond-300.woff2" as="font" type="font/woff2" crossorigin>
@@ -568,22 +568,57 @@ p:last-child{margin-bottom:0}
 .hcontact a,a[href^="tel:"],a[href^="https://wa.me/"]{display:inline-flex;align-items:center;min-height:44px}
 .site-foot a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:700px){.office img{aspect-ratio:1000/1047}}
-.lang-index{margin-top:clamp(22px,2.6vw,34px)}.lang-index .lbl-sm{display:block;margin-bottom:10px}
+
+/* language switcher */
+.langswitch{position:relative;display:block;text-align:right;margin:0 0 6px}
+.langbtn{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 2px;background:none;border:0;color:rgba(244,241,234,.82);font-family:var(--sans);font-size:11px;font-weight:400;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;-webkit-appearance:none;appearance:none}
+.langbtn:hover,.langbtn:focus-visible{color:var(--gold);outline:none}
+.langbtn .chev{display:block;transition:transform .22s ease;opacity:.85}
+.langbtn[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.langpanel{position:relative;width:100vw;margin-left:calc(50% - 50vw);z-index:90;overflow:hidden;max-height:0;opacity:0;background:#0B1520;border-bottom:1px solid rgba(169,136,78,.45);transition:max-height .24s ease,opacity .18s ease}
+.langpanel.open{max-height:420px;opacity:1}
+.langlist{list-style:none;margin:0;padding:6px 0;display:flex;flex-direction:column}
+.langlist li{margin:0;padding:0}
+.langlist .nm{flex:1;min-width:0}
+.langlist a,.langlist .cur{display:flex;align-items:center;gap:14px;min-height:48px;padding:0 22px;color:rgba(244,241,234,.86);text-decoration:none;font-family:var(--sans);font-size:15px;letter-spacing:.01em;border-bottom:1px solid rgba(244,241,234,.07)}
+.langlist li:last-child a,.langlist li:last-child .cur{border-bottom:0}
+.langlist .code{font-family:var(--sans);font-size:10px;font-weight:500;letter-spacing:.09em;line-height:1;width:24px;text-align:center;color:rgba(244,241,234,.55)}
+.langlist .tick{color:var(--gold);font-size:13px;line-height:1}
+.langlist a:hover,.langlist a:focus-visible{background:rgba(169,136,78,.13);color:#FBF9F4;outline:none}
+.langlist .cur{color:var(--gold)}
+@media(min-width:760px){
+  .langlist{flex-direction:row;justify-content:center;gap:2px;padding:10px 0;flex-wrap:wrap}
+  .langlist a,.langlist .cur{min-height:44px;padding:0 16px;border-bottom:0;font-size:13.5px}
+  .langlist li+li a,.langlist li+li .cur{position:relative}
+  .langlist li+li a::before,.langlist li+li .cur::before{content:"";position:absolute;left:0;top:50%;height:14px;width:1px;margin-top:-7px;background:rgba(244,241,234,.14)}
+  .langpanel.open{max-height:140px}
+}
+@media(prefers-reduced-motion:reduce){.langbtn .chev,.langpanel{transition:none}}
+
+.payline{margin:16px 0 0;font-size:13.5px;line-height:1.6;letter-spacing:.01em;color:var(--muted)}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LegalService","@id":"https://hussein-shaheen-law.github.io/#legalservice","name":"Hussein Shaheen Law Office","alternateName":"مكتب حسين شاهين للمحاماة","url":"https://hussein-shaheen-law.github.io/","image":"https://hussein-shaheen-law.github.io/assets/img/og-1200x630.jpg","telephone":"+201096674050","email":"husseinshaheenlaw@gmail.com","areaServed":[{"@type":"City","name":"Damietta"},{"@type":"Country","name":"Egypt"}],"address":{"@type":"PostalAddress","addressLocality":"Damietta","addressCountry":"EG"},"sameAs":["https://www.linkedin.com/in/hussein-shaheen-law"],"employee":{"@id":"https://hussein-shaheen-law.github.io/#attorney"},"logo":{"@type":"ImageObject","url":"https://hussein-shaheen-law.github.io/assets/img/og-1200x630.jpg","width":1200,"height":630},"contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+201096674050","email":"husseinshaheenlaw@gmail.com","availableLanguage":["en","ar","pl","zh"]}},{"@type":"Person","@id":"https://hussein-shaheen-law.github.io/#attorney","name":"Hussein Refat Shaheen","jobTitle":"Lawyer","worksFor":{"@id":"https://hussein-shaheen-law.github.io/#legalservice"},"memberOf":{"@type":"Organization","name":"Egyptian Bar Association"},"knowsLanguage":["ar","en"]},{"@type":"BreadcrumbList","@id":"https://hussein-shaheen-law.github.io/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hussein-shaheen-law.github.io/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LegalService","@id":"https://hussein-shaheen-law.github.io/#legalservice","name":"Hussein Shaheen Law Office","alternateName":"مكتب حسين شاهين للمحاماة","url":"https://hussein-shaheen-law.github.io/","image":"https://hussein-shaheen-law.github.io/assets/img/og-1200x630.jpg","telephone":"+201096674050","email":"husseinshaheenlaw@gmail.com","areaServed":{"@type":"Country","name":"Egypt"},"address":{"@type":"PostalAddress","addressLocality":"Damietta","addressCountry":"EG"},"sameAs":["https://www.linkedin.com/in/hussein-shaheen-law","https://lawzana.com/lawyer/hussein-shaheen-law-office"],"employee":{"@id":"https://hussein-shaheen-law.github.io/#attorney"},"logo":{"@type":"ImageObject","url":"https://hussein-shaheen-law.github.io/assets/img/og-1200x630.jpg","width":1200,"height":630},"contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+201096674050","email":"husseinshaheenlaw@gmail.com","availableLanguage":["en","ar","pl","zh"]}},{"@type":"Person","@id":"https://hussein-shaheen-law.github.io/#attorney","name":"Hussein Refat Shaheen","jobTitle":"Lawyer","worksFor":{"@id":"https://hussein-shaheen-law.github.io/#legalservice"},"memberOf":{"@type":"Organization","name":"Egyptian Bar Association","identifier":"353466"},"knowsLanguage":["ar","en"],"url":"https://hussein-shaheen-law.github.io/","telephone":"+201096674050","address":{"@type":"PostalAddress","addressLocality":"Damietta","addressCountry":"EG"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Helwan University"},"sameAs":["https://www.linkedin.com/in/hussein-shaheen-law","https://lawzana.com/lawyer/hussein-shaheen-law-office"]},{"@type":"BreadcrumbList","@id":"https://hussein-shaheen-law.github.io/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hussein-shaheen-law.github.io/"}]}]}</script>
 </head>
 <body>
 
 <header class="hero">
   <div class="wrap">
-    <div class="langbar">
-      <span class="lang-cur">EN</span>
-      <span class="lang-sep" aria-hidden="true">|</span>
-      <a href="ar/" hreflang="ar" lang="ar">عربي</a>
-      <span class="lang-sep" aria-hidden="true">|</span>
-      <a href="zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
-      <span class="lang-sep" aria-hidden="true">|</span>
-      <a href="https://hussein-shaheen-law.github.io/pl/" hreflang="pl" lang="pl">PL</a>
+    <div class="langswitch">
+      <button class="langbtn" id="langbtn" type="button" aria-expanded="false" aria-controls="langpanel" aria-haspopup="true">
+        <span class="langbtn-label">English</span>
+        <svg class="chev" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3.5 6L8 10.5 12.5 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="langpanel" id="langpanel" role="region" aria-label="Language">
+        <ul class="langlist">
+          <li><span class="cur" aria-current="true"><span class="code" aria-hidden="true">EN</span><span class="nm">English</span><span class="tick" aria-hidden="true">✓</span></span></li>
+          <li><a href="ar/" hreflang="ar" lang="ar"><span class="code" aria-hidden="true">AR</span><span class="nm">العربية</span></a></li>
+          <li><a href="zh/" hreflang="zh" lang="zh"><span class="code" aria-hidden="true">ZH</span><span class="nm">中文</span></a></li>
+          <li><a href="https://hussein-shaheen-law.github.io/pl/" hreflang="pl" lang="pl"><span class="code" aria-hidden="true">PL</span><span class="nm">Polski</span></a></li>
+          <li><a href="https://hussein-shaheen-law.github.io/fr/" hreflang="fr" lang="fr"><span class="code" aria-hidden="true">FR</span><span class="nm">Français</span></a></li>
+          <li><a href="https://hussein-shaheen-law.github.io/ru/" hreflang="ru" lang="ru"><span class="code" aria-hidden="true">RU</span><span class="nm">Русский</span></a></li>
+          <li><a href="https://hussein-shaheen-law.github.io/es/" hreflang="es" lang="es"><span class="code" aria-hidden="true">ES</span><span class="nm">Español</span></a></li>
+        </ul>
+      </div>
     </div>
 
     <div class="masthead">
@@ -601,7 +636,7 @@ p:last-child{margin-bottom:0}
     <div class="hero-inner" id="top">
       <p class="eyebrow">Egyptian Bar registration no. 353466</p>
       <h1>Legal work, field verification and collection inside Egypt.</h1>
-      <p class="hero-line">An Egyptian law office admitted to the Egyptian Bar in 2007, working inside Egypt for clients outside it: legal work, field verification and collection.</p>
+      <p class="hero-line">An Egyptian law office admitted to the Egyptian Bar in 2007, working inside Egypt for clients outside it: legal work, field verification and collection. The office works across the Arab Republic of Egypt, in every governorate; Damietta is its seat, not the limit of its work.</p>
       <div class="actions">
         <a class="btn btn-ghost" href="https://wa.me/201096674050" target="_blank" rel="noopener">WhatsApp</a>
       </div>
@@ -666,7 +701,7 @@ p:last-child{margin-bottom:0}
           <p class="lead">Where the verified file justifies it, the office handles collection inside Egypt: a formal notice served by a bailiff, payment orders where the law allows, suit, and enforcement.</p>
           <div class="note">
             <span class="lbl-sm">Remuneration</span>
-            A commission on sums actually recovered. No advance is required on collection files.
+            A commission on sums actually recovered.
           </div>
         </div>
       </div>
@@ -676,7 +711,7 @@ p:last-child{margin-bottom:0}
   <section class="sect" id="partners">
     <div class="wrap">
       <div class="shead"><span class="num">04</span><span>International partnerships</span></div>
-      <p class="statement">The office works with partner collection firms and networks in China and Poland, and receives cross-border files through them. It remains open to new strategic partnerships in other jurisdictions.</p>
+      <p class="statement">The office works with partner collection firms and networks in China, the Gulf and Europe, and receives cross-border files through them. It remains open to new strategic partnerships in other jurisdictions.</p>
     </div>
   </section>
 
@@ -749,28 +784,6 @@ p:last-child{margin-bottom:0}
         <li><a href="collection-agencies-partner-egypt/">An Egyptian partner</a><span>For collection agencies holding files in Egypt.</span></li>
         <li><a href="verify-egyptian-company/">Checking a company</a><span>Before you sign: the register number, the extract, and what neither says.</span></li>
       </ul>
-      <div class="lang-index">
-        <p class="lbl-sm">Arabic pages</p>
-        <ul class="guides">
-          <li><a href="ar/tahsil-al-duyun-fi-misr/" hreflang="ar" lang="ar">تحصيل الديون في مصر لجهة أجنبية</a><span>Debt collection in Egypt, in Arabic.</span></li>
-          <li><a href="ar/al-fahs-al-maydani-fi-misr/" hreflang="ar" lang="ar">الفحص الميداني في مصر</a><span>Field verification in Egypt, in Arabic.</span></li>
-          <li><a href="ar/tanfiz-al-ahkam-al-ajnabiya-fi-misr/" hreflang="ar" lang="ar">تنفيذ الأحكام الأجنبية في مصر</a><span>Enforcing a foreign judgment in Egypt, in Arabic.</span></li>
-          <li><a href="ar/al-shik-bidon-rasid-fi-misr/" hreflang="ar" lang="ar">الشيك بدون رصيد في مصر</a><span>A dishonoured cheque in Egypt, in Arabic.</span></li>
-          <li><a href="ar/sharik-misri-li-sharikat-al-tahsil/" hreflang="ar" lang="ar">شريك مصري لشركات التحصيل</a><span>An Egyptian partner for collection agencies, in Arabic.</span></li>
-          <li><a href="ar/al-tahqquq-min-sharika-misriya/" hreflang="ar" lang="ar">التحقق من شركة مصرية قبل التعاقد</a><span>Checking an Egyptian company before you sign, in Arabic.</span></li>
-          <li><a href="ar/al-amal-al-qanuni-fi-misr/" hreflang="ar" lang="ar">الأعمال القانونية في مصر لعملاء خارجها</a><span>Legal work in Egypt for foreign clients, in Arabic.</span></li>
-        </ul>
-        <p class="lbl-sm">Polish pages</p>
-        <ul class="guides">
-          <li><a href="pl/windykacja-dlugow-w-egipcie/" hreflang="pl" lang="pl">Windykacja długów w Egipcie</a><span>Debt collection in Egypt, in Polish.</span></li>
-          <li><a href="pl/weryfikacja-terenowa-w-egipcie/" hreflang="pl" lang="pl">Weryfikacja terenowa w Egipcie</a><span>Field verification in Egypt, in Polish.</span></li>
-          <li><a href="pl/sady-zagraniczne-w-egipcie/" hreflang="pl" lang="pl">Wykonanie orzeczenia zagranicznego w Egipcie</a><span>Enforcing a foreign judgment in Egypt, in Polish.</span></li>
-          <li><a href="pl/czek-bez-pokrycia-w-egipcie/" hreflang="pl" lang="pl">Czek bez pokrycia w Egipcie</a><span>A dishonoured cheque in Egypt, in Polish.</span></li>
-          <li><a href="pl/wspolpraca-windykacyjna-w-egipcie/" hreflang="pl" lang="pl">Egipski partner dla agencji windykacyjnych</a><span>An Egyptian partner for collection agencies, in Polish.</span></li>
-          <li><a href="pl/weryfikacja-firmy-w-egipcie/" hreflang="pl" lang="pl">Weryfikacja firmy w Egipcie</a><span>Checking an Egyptian company, in Polish.</span></li>
-          <li><a href="pl/praca-prawna-w-egipcie/" hreflang="pl" lang="pl">Praca prawna w Egipcie</a><span>Legal work in Egypt, in Polish.</span></li>
-        </ul>
-      </div>
     </div>
   </section>
 
@@ -781,6 +794,7 @@ p:last-child{margin-bottom:0}
         <div class="stitle"><h2>Write to the office.</h2></div>
         <div class="sbody">
           <p class="lead">Write to the office with the debtor's name and the address you hold.</p>
+          <p class="payline">Legal consultations are paid in advance.</p>
           <div class="actions">
             <a class="btn btn-ghost" href="https://wa.me/201096674050" target="_blank" rel="noopener">WhatsApp</a>
           </div>
@@ -798,11 +812,21 @@ p:last-child{margin-bottom:0}
       <p>Hussein Shaheen Law Office · Damietta, Egypt · <a href="https://www.linkedin.com/in/hussein-shaheen-law" target="_blank" rel="noopener">LinkedIn</a></p>
       <p class="mark">Legal work · Field verification · Collection inside Egypt</p>
     </div>
-      <p class="mark">Arabic pages: <a href="ar/tahsil-al-duyun-fi-misr/" hreflang="ar" lang="ar">تحصيل الديون في مصر لجهة أجنبية</a> · <a href="ar/al-fahs-al-maydani-fi-misr/" hreflang="ar" lang="ar">الفحص الميداني في مصر</a> · <a href="ar/tanfiz-al-ahkam-al-ajnabiya-fi-misr/" hreflang="ar" lang="ar">تنفيذ الأحكام الأجنبية في مصر</a> · <a href="ar/al-shik-bidon-rasid-fi-misr/" hreflang="ar" lang="ar">الشيك بدون رصيد في مصر</a> · <a href="ar/sharik-misri-li-sharikat-al-tahsil/" hreflang="ar" lang="ar">شريك مصري لشركات التحصيل</a> · <a href="ar/al-tahqquq-min-sharika-misriya/" hreflang="ar" lang="ar">التحقق من شركة مصرية قبل التعاقد</a> · <a href="ar/al-amal-al-qanuni-fi-misr/" hreflang="ar" lang="ar">الأعمال القانونية في مصر لعملاء خارجها</a></p>
-      <p class="mark">Polish pages: <a href="pl/windykacja-dlugow-w-egipcie/" hreflang="pl" lang="pl">Windykacja długów w Egipcie</a> · <a href="pl/weryfikacja-terenowa-w-egipcie/" hreflang="pl" lang="pl">Weryfikacja terenowa w Egipcie</a> · <a href="pl/sady-zagraniczne-w-egipcie/" hreflang="pl" lang="pl">Wykonanie orzeczenia zagranicznego w Egipcie</a> · <a href="pl/czek-bez-pokrycia-w-egipcie/" hreflang="pl" lang="pl">Czek bez pokrycia w Egipcie</a> · <a href="pl/wspolpraca-windykacyjna-w-egipcie/" hreflang="pl" lang="pl">Egipski partner dla agencji windykacyjnych</a> · <a href="pl/weryfikacja-firmy-w-egipcie/" hreflang="pl" lang="pl">Weryfikacja firmy w Egipcie</a> · <a href="pl/praca-prawna-w-egipcie/" hreflang="pl" lang="pl">Praca prawna w Egipcie</a></p>
   </div>
 
 </main>
 
+
+<script>
+(function(){
+  var b=document.getElementById('langbtn'),p=document.getElementById('langpanel');
+  if(!b||!p)return;
+  function set(o){b.setAttribute('aria-expanded',o?'true':'false');p.classList.toggle('open',o);}
+  b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();set(b.getAttribute('aria-expanded')!=='true');});
+  document.addEventListener('click',function(e){if(!p.contains(e.target)&&!b.contains(e.target))set(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'||e.key==='Esc')set(false);});
+  p.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+})();
+</script>
 </body>
 </html>
