@@ -579,7 +579,7 @@ p:last-child{margin-bottom:0}
 .langbtn:hover,.langbtn:focus-visible{color:var(--gold);outline:none}
 .langbtn .chev{display:block;transition:transform .22s ease;opacity:.85}
 .langbtn[aria-expanded="true"] .chev{transform:rotate(180deg)}
-.langpanel{position:relative;width:100vw;margin-left:calc(50% - 50vw);z-index:90;overflow:hidden;max-height:0;opacity:0;background:#0B1520;border-bottom:1px solid rgba(169,136,78,.45);transition:max-height .24s ease,opacity .18s ease}
+.langpanel{position:relative;width:auto;margin-left:calc(-1 * clamp(20px,4vw,48px));margin-right:calc(-1 * clamp(20px,4vw,48px));z-index:90;overflow:hidden;max-height:0;opacity:0;background:#0B1520;border-bottom:1px solid rgba(169,136,78,.45);transition:max-height .24s ease,opacity .18s ease}
 .langpanel.open{max-height:420px;opacity:1}
 .langlist{list-style:none;margin:0;padding:6px 0;display:flex;flex-direction:column}
 .langlist li{margin:0;padding:0}
