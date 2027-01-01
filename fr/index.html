@@ -599,7 +599,10 @@ p:last-child{margin-bottom:0}
 @media(prefers-reduced-motion:reduce){.langbtn .chev,.langpanel{transition:none}}
 
 .payline{margin:16px 0 0;font-size:13.5px;line-height:1.6;letter-spacing:.01em;color:var(--muted)}
-.lang-index{margin-top:clamp(22px,2.6vw,34px)}.lang-index .lbl-sm{display:block;margin-bottom:10px}
+.lang-index{padding:clamp(26px,3vw,38px) 0 clamp(22px,2.6vw,34px);border-top:1px solid var(--rule)}
+.lang-index .lbl-sm{display:block;margin-bottom:10px}
+.lang-index .cur .langname{display:block;font-family:var(--serif);font-size:clamp(18px,1.7vw,21px);line-height:1.25;color:var(--ink);font-weight:600}
+.lang-index .cur .langname::after{content:" ✓";font-size:12px;color:var(--gold)}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LegalService","@id":"https://hussein-shaheen-law.github.io/#legalservice","name":"Hussein Shaheen Law Office","alternateName":"مكتب حسين شاهين للمحاماة","url":"https://hussein-shaheen-law.github.io/","image":"https://hussein-shaheen-law.github.io/assets/img/og-1200x630.jpg","telephone":"+201096674050","email":"husseinshaheenlaw@gmail.com","areaServed":{"@type":"Country","name":"Égypte"},"address":{"@type":"PostalAddress","addressLocality":"Damiette","addressCountry":"EG"},"sameAs":["https://www.linkedin.com/in/hussein-shaheen-law","https://lawzana.com/lawyer/hussein-shaheen-law-office"],"employee":{"@id":"https://hussein-shaheen-law.github.io/#attorney"},"logo":{"@type":"ImageObject","url":"https://hussein-shaheen-law.github.io/assets/img/og-1200x630.jpg","width":1200,"height":630},"contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+201096674050","email":"husseinshaheenlaw@gmail.com","availableLanguage":["en","ar","pl","zh"]}},{"@type":"Person","@id":"https://hussein-shaheen-law.github.io/#attorney","name":"Hussein Refat Shaheen","jobTitle":"Lawyer","worksFor":{"@id":"https://hussein-shaheen-law.github.io/#legalservice"},"memberOf":{"@type":"Organization","name":"Egyptian Bar Association","identifier":"353466"},"knowsLanguage":["ar","en"],"url":"https://hussein-shaheen-law.github.io/","telephone":"+201096674050","address":{"@type":"PostalAddress","addressLocality":"Damietta","addressCountry":"EG"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Helwan University"},"sameAs":["https://www.linkedin.com/in/hussein-shaheen-law","https://lawzana.com/lawyer/hussein-shaheen-law-office"]},{"@type":"BreadcrumbList","@id":"https://hussein-shaheen-law.github.io/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://hussein-shaheen-law.github.io/"}]}]}</script>
 </head>
@@ -811,17 +814,21 @@ p:last-child{margin-bottom:0}
     </div>
   </section>
 
+        
+
         <div class="lang-index">
+        <div class="wrap">
         <p class="lbl-sm">Aussi disponible en</p>
         <ul class="guides">
           <li><a href="/" hreflang="en" lang="en">English</a><span>Home</span></li>
           <li><a href="/ar/" hreflang="ar" lang="ar">العربية</a><span>الرئيسية</span></li>
           <li><a href="/pl/" hreflang="pl" lang="pl">Polski</a><span>Strona główna</span></li>
           <li><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a><span>首页</span></li>
-          <li class="cur" aria-current="true"><span lang="fr">Français</span><span>Accueil</span></li>
+          <li class="cur" aria-current="true"><span class="langname" lang="fr">Français</span><span>Accueil</span></li>
           <li><a href="/ru/" hreflang="ru" lang="ru">Русский</a><span>Главная</span></li>
           <li><a href="/es/" hreflang="es" lang="es">Español</a><span>Inicio</span></li>
         </ul>
+        </div>
       </div>
 
   <div class="site-foot">

@@ -615,7 +615,10 @@ p:last-child{margin-bottom:0}
 @media(prefers-reduced-motion:reduce){.langbtn .chev,.langpanel{transition:none}}
 
 .payline{margin:16px 0 0;font-size:13.5px;line-height:1.6;letter-spacing:.01em;color:var(--muted)}
-.lang-index{margin-top:clamp(22px,2.6vw,34px)}.lang-index .lbl-sm{display:block;margin-bottom:10px}
+.lang-index{padding:clamp(26px,3vw,38px) 0 clamp(22px,2.6vw,34px);border-top:1px solid var(--rule)}
+.lang-index .lbl-sm{display:block;margin-bottom:10px}
+.lang-index .cur .langname{display:block;font-family:var(--serif);font-size:clamp(18px,1.7vw,21px);line-height:1.25;color:var(--ink);font-weight:600}
+.lang-index .cur .langname::after{content:" ✓";font-size:12px;color:var(--gold)}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LegalService","@id":"https://hussein-shaheen-law.github.io/#legalservice","name":"Hussein Shaheen Law Office","alternateName":"مكتب حسين شاهين للمحاماة","url":"https://hussein-shaheen-law.github.io/","image":"https://hussein-shaheen-law.github.io/assets/img/og-1200x630.jpg","telephone":"+201096674050","email":"husseinshaheenlaw@gmail.com","areaServed":{"@type":"Country","name":"Égypte"},"address":{"@type":"PostalAddress","addressLocality":"Damiette","addressCountry":"EG"},"sameAs":["https://www.linkedin.com/in/hussein-shaheen-law","https://lawzana.com/lawyer/hussein-shaheen-law-office"],"employee":{"@id":"https://hussein-shaheen-law.github.io/#attorney"},"logo":{"@type":"ImageObject","url":"https://hussein-shaheen-law.github.io/assets/img/og-1200x630.jpg","width":1200,"height":630},"contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+201096674050","email":"husseinshaheenlaw@gmail.com","availableLanguage":["en","ar","pl","zh"]}},{"@type":"Person","@id":"https://hussein-shaheen-law.github.io/#attorney","name":"Hussein Refat Shaheen","jobTitle":"Avocat","worksFor":{"@id":"https://hussein-shaheen-law.github.io/#legalservice"},"memberOf":{"@type":"Organization","name":"Egyptian Bar Association","identifier":"353466"},"knowsLanguage":["ar","en"],"url":"https://hussein-shaheen-law.github.io/","telephone":"+201096674050","address":{"@type":"PostalAddress","addressLocality":"Damiette","addressCountry":"EG"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Helwan University"},"sameAs":["https://www.linkedin.com/in/hussein-shaheen-law","https://lawzana.com/lawyer/hussein-shaheen-law-office"]},{"@type":"FAQPage","@id":"https://hussein-shaheen-law.github.io/dishonoured-cheque-in-egypt/#faq","url":"https://hussein-shaheen-law.github.io/dishonoured-cheque-in-egypt/","mainEntity":[{"@type":"Question","name":"La plainte pénale permet-elle de récupérer l'argent ?","acceptedAnswer":{"@type":"Answer","text":"Pas à elle seule. L'article 534 prononce un emprisonnement ou une amende ; il n'ordonne pas le paiement de la valeur du chèque. Le montant est réclamé dans l'action civile, et les deux avancent en parallèle."}},{"@type":"Question","name":"L'action pénale peut-elle se clore par une transaction ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Le quatrième alinéa de l'article 534 permet à la victime ou à son représentant privé de demander au ministère public ou au tribunal de constater une transaction à tout stade, et la transaction met fin à l'action pénale même lorsqu'elle a été engagée par plainte directe."}},{"@type":"Question","name":"Le chèque a plus de six mois. Est-il sans valeur ?","acceptedAnswer":{"@type":"Answer","text":"Pas nécessairement. L'article 504 fixe le délai de présentation, et l'article 506 dispose que la banque ne peut refuser le paiement tant qu'elle détient la provision, même après l'expiration de ce délai. Le cabinet lit le titre, la réponse de la banque et la date avant de conseiller."}}]},{"@type":"BreadcrumbList","@id":"https://hussein-shaheen-law.github.io/dishonoured-cheque-in-egypt/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hussein-shaheen-law.github.io/"},{"@type":"ListItem","position":2,"name":"Un chèque impayé en Égypte : l'action civile et la plainte pénale.","item":"https://hussein-shaheen-law.github.io/dishonoured-cheque-in-egypt/"}]}]}</script>
 </head><body>
@@ -834,17 +837,21 @@ p:last-child{margin-bottom:0}
     </div>
   </section>
 
+        
+
         <div class="lang-index">
+        <div class="wrap">
         <p class="lbl-sm">Aussi disponible en</p>
         <ul class="guides">
           <li><a href="/dishonoured-cheque-in-egypt/" hreflang="en" lang="en">English</a><span>Dishonoured cheque</span></li>
           <li><a href="/ar/al-shik-bidon-rasid-fi-misr/" hreflang="ar" lang="ar">العربية</a><span>الشيك بدون رصيد</span></li>
           <li><a href="/pl/czek-bez-pokrycia-w-egipcie/" hreflang="pl" lang="pl">Polski</a><span>Czek bez pokrycia</span></li>
           <li><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a><span>空头支票</span></li>
-          <li class="cur" aria-current="true"><span lang="fr">Français</span><span>Chèque impayé</span></li>
+          <li class="cur" aria-current="true"><span class="langname" lang="fr">Français</span><span>Chèque impayé</span></li>
           <li><a href="/ru/dishonoured-cheque-in-egypt/" hreflang="ru" lang="ru">Русский</a><span>Неоплаченный чек</span></li>
           <li><a href="/es/dishonoured-cheque-in-egypt/" hreflang="es" lang="es">Español</a><span>Cheque impayado</span></li>
         </ul>
+        </div>
       </div>
 
   <div class="site-foot">

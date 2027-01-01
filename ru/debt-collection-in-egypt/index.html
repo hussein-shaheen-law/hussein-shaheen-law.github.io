@@ -615,7 +615,10 @@ p:last-child{margin-bottom:0}
 @media(prefers-reduced-motion:reduce){.langbtn .chev,.langpanel{transition:none}}
 
 .payline{margin:16px 0 0;font-size:13.5px;line-height:1.6;letter-spacing:.01em;color:var(--muted)}
-.lang-index{margin-top:clamp(22px,2.6vw,34px)}.lang-index .lbl-sm{display:block;margin-bottom:10px}
+.lang-index{padding:clamp(26px,3vw,38px) 0 clamp(22px,2.6vw,34px);border-top:1px solid var(--rule)}
+.lang-index .lbl-sm{display:block;margin-bottom:10px}
+.lang-index .cur .langname{display:block;font-family:var(--serif);font-size:clamp(18px,1.7vw,21px);line-height:1.25;color:var(--ink);font-weight:600}
+.lang-index .cur .langname::after{content:" ✓";font-size:12px;color:var(--gold)}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LegalService","@id":"https://hussein-shaheen-law.github.io/#legalservice","name":"Hussein Shaheen Law Office","alternateName":"مكتب حسين شاهين للمحاماة","url":"https://hussein-shaheen-law.github.io/","image":"https://hussein-shaheen-law.github.io/assets/img/og-1200x630.jpg","telephone":"+201096674050","email":"husseinshaheenlaw@gmail.com","areaServed":{"@type":"Country","name":"Египет"},"address":{"@type":"PostalAddress","addressLocality":"Думьят","addressCountry":"EG"},"sameAs":["https://www.linkedin.com/in/hussein-shaheen-law","https://lawzana.com/lawyer/hussein-shaheen-law-office"],"employee":{"@id":"https://hussein-shaheen-law.github.io/#attorney"},"logo":{"@type":"ImageObject","url":"https://hussein-shaheen-law.github.io/assets/img/og-1200x630.jpg","width":1200,"height":630},"contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+201096674050","email":"husseinshaheenlaw@gmail.com","availableLanguage":["en","ar","pl","zh"]}},{"@type":"Person","@id":"https://hussein-shaheen-law.github.io/#attorney","name":"Hussein Refat Shaheen","jobTitle":"Адвокат","worksFor":{"@id":"https://hussein-shaheen-law.github.io/#legalservice"},"memberOf":{"@type":"Organization","name":"Egyptian Bar Association","identifier":"353466"},"knowsLanguage":["ar","en"],"url":"https://hussein-shaheen-law.github.io/","telephone":"+201096674050","address":{"@type":"PostalAddress","addressLocality":"Думьят","addressCountry":"EG"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Helwan University"},"sameAs":["https://www.linkedin.com/in/hussein-shaheen-law","https://lawzana.com/lawyer/hussein-shaheen-law-office"]},{"@type":"FAQPage","@id":"https://hussein-shaheen-law.github.io/debt-collection-in-egypt/#faq","url":"https://hussein-shaheen-law.github.io/debt-collection-in-egypt/","mainEntity":[{"@type":"Question","name":"Может ли персонал кредитора подать требование в Египте?","acceptedAnswer":{"@type":"Answer","text":"Нет. Статья 3 Закона об адвокатуре 17/1983 предусматривает, что никто, кроме адвокатов, не может выполнять работу адвоката, включая представительство сторон в судах и перед арбитражными трибуналами и связанные с этим процессуальные действия. Статья 58 добавляет, что исковые заявления и ходатайства о судебном приказе, подаваемые в суды первой инстанции и административные суды, не принимаются, если не подписаны адвокатом, а процессуальное действие, совершённое иначе, считается ничтожным."}},{"@type":"Question","name":"Охватывает ли путь судебного приказа неоплаченный чек?","acceptedAnswer":{"@type":"Answer","text":"Статья 201 охватывает его во втором абзаце: те же положения применяются, когда держатель торгового документа ограничивает свой регресс векселедателем, трассантом, акцептантом или гарантом любого из них. Если держатель хочет предъявить требования и к другим лицам, применяются обычные правила предъявления требования."}},{"@type":"Question","name":"Что нужно фирме, чтобы начать?","acceptedAnswer":{"@type":"Answer","text":"Копия документа, полное юридическое имя должника и адрес в том виде, как он указан в документах, а также любая переписка или признание долга. По этим документам фирма отвечает письменно, указывая путь, который поддерживает дело, и этапы, которые этот путь включает."}}]},{"@type":"BreadcrumbList","@id":"https://hussein-shaheen-law.github.io/debt-collection-in-egypt/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hussein-shaheen-law.github.io/"},{"@type":"ListItem","position":2,"name":"Взыскание коммерческой задолженности в Египте.","item":"https://hussein-shaheen-law.github.io/debt-collection-in-egypt/"}]}]}</script>
 </head><body>
@@ -807,7 +810,10 @@ p:last-child{margin-bottom:0}
     </div>
   </section>
 
+        
+
         <div class="lang-index">
+        <div class="wrap">
         <p class="lbl-sm">Также доступно на</p>
         <ul class="guides">
           <li><a href="/debt-collection-in-egypt/" hreflang="en" lang="en">English</a><span>Debt collection</span></li>
@@ -815,9 +821,10 @@ p:last-child{margin-bottom:0}
           <li><a href="/pl/windykacja-dlugow-w-egipcie/" hreflang="pl" lang="pl">Polski</a><span>Windykacja długów</span></li>
           <li><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a><span>债务追收</span></li>
           <li><a href="/fr/debt-collection-in-egypt/" hreflang="fr" lang="fr">Français</a><span>Recouvrement</span></li>
-          <li class="cur" aria-current="true"><span lang="ru">Русский</span><span>Взыскание долгов</span></li>
+          <li class="cur" aria-current="true"><span class="langname" lang="ru">Русский</span><span>Взыскание долгов</span></li>
           <li><a href="/es/debt-collection-in-egypt/" hreflang="es" lang="es">Español</a><span>Cobro de deudas</span></li>
         </ul>
+        </div>
       </div>
 
   <div class="site-foot">

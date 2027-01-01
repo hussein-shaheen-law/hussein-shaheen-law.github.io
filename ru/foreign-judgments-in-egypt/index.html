@@ -615,7 +615,10 @@ p:last-child{margin-bottom:0}
 @media(prefers-reduced-motion:reduce){.langbtn .chev,.langpanel{transition:none}}
 
 .payline{margin:16px 0 0;font-size:13.5px;line-height:1.6;letter-spacing:.01em;color:var(--muted)}
-.lang-index{margin-top:clamp(22px,2.6vw,34px)}.lang-index .lbl-sm{display:block;margin-bottom:10px}
+.lang-index{padding:clamp(26px,3vw,38px) 0 clamp(22px,2.6vw,34px);border-top:1px solid var(--rule)}
+.lang-index .lbl-sm{display:block;margin-bottom:10px}
+.lang-index .cur .langname{display:block;font-family:var(--serif);font-size:clamp(18px,1.7vw,21px);line-height:1.25;color:var(--ink);font-weight:600}
+.lang-index .cur .langname::after{content:" ✓";font-size:12px;color:var(--gold)}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LegalService","@id":"https://hussein-shaheen-law.github.io/#legalservice","name":"Hussein Shaheen Law Office","alternateName":"مكتب حسين شاهين للمحاماة","url":"https://hussein-shaheen-law.github.io/","image":"https://hussein-shaheen-law.github.io/assets/img/og-1200x630.jpg","telephone":"+201096674050","email":"husseinshaheenlaw@gmail.com","areaServed":{"@type":"Country","name":"Египет"},"address":{"@type":"PostalAddress","addressLocality":"Думьят","addressCountry":"EG"},"sameAs":["https://www.linkedin.com/in/hussein-shaheen-law","https://lawzana.com/lawyer/hussein-shaheen-law-office"],"employee":{"@id":"https://hussein-shaheen-law.github.io/#attorney"},"logo":{"@type":"ImageObject","url":"https://hussein-shaheen-law.github.io/assets/img/og-1200x630.jpg","width":1200,"height":630},"contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+201096674050","email":"husseinshaheenlaw@gmail.com","availableLanguage":["en","ar","pl","zh"]}},{"@type":"Person","@id":"https://hussein-shaheen-law.github.io/#attorney","name":"Hussein Refat Shaheen","jobTitle":"Адвокат","worksFor":{"@id":"https://hussein-shaheen-law.github.io/#legalservice"},"memberOf":{"@type":"Organization","name":"Egyptian Bar Association","identifier":"353466"},"knowsLanguage":["ar","en"],"url":"https://hussein-shaheen-law.github.io/","telephone":"+201096674050","address":{"@type":"PostalAddress","addressLocality":"Думьят","addressCountry":"EG"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Helwan University"},"sameAs":["https://www.linkedin.com/in/hussein-shaheen-law","https://lawzana.com/lawyer/hussein-shaheen-law-office"]},{"@type":"FAQPage","@id":"https://hussein-shaheen-law.github.io/foreign-judgments-in-egypt/#faq","url":"https://hussein-shaheen-law.github.io/foreign-judgments-in-egypt/","mainEntity":[{"@type":"Question","name":"Исполнимо ли иностранное решение в Египте без нового дела?","acceptedAnswer":{"@type":"Answer","text":"Нет. Статья 296 позволяет постановить исполнение, а статья 297 требует заявления в суд первой инстанции округа, где испрашивается исполнение, поданного по обычным правилам предъявления требования. Затем суд проверяет условия статьи 298."}},{"@type":"Question","name":"Следует ли иностранное арбитражное решение тому же пути?","acceptedAnswer":{"@type":"Answer","text":"Статья 299 применяет те же положения к арбитражным решениям, вынесенным за границей, с дополнительным требованием, чтобы предмет спора был арбитрабельным по египетскому праву."}},{"@type":"Question","name":"Что означает взаимность на практике?","acceptedAnswer":{"@type":"Answer","text":"Статья 296 делает условиями то, что предусматривает собственный закон иностранного государства для египетских решений. Фирма читает этот закон первым, потому что он определяет, что должно быть доказано в деле, прежде чем египетский суд посмотрит на остальное."}}]},{"@type":"BreadcrumbList","@id":"https://hussein-shaheen-law.github.io/foreign-judgments-in-egypt/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hussein-shaheen-law.github.io/"},{"@type":"ListItem","position":2,"name":"Исполнение иностранного решения в Египте.","item":"https://hussein-shaheen-law.github.io/foreign-judgments-in-egypt/"}]}]}</script>
 </head><body>
@@ -802,7 +805,10 @@ p:last-child{margin-bottom:0}
     </div>
   </section>
 
+        
+
         <div class="lang-index">
+        <div class="wrap">
         <p class="lbl-sm">Также доступно на</p>
         <ul class="guides">
           <li><a href="/foreign-judgments-in-egypt/" hreflang="en" lang="en">English</a><span>Foreign judgments</span></li>
@@ -810,9 +816,10 @@ p:last-child{margin-bottom:0}
           <li><a href="/pl/sady-zagraniczne-w-egipcie/" hreflang="pl" lang="pl">Polski</a><span>Orzeczenia zagraniczne</span></li>
           <li><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a><span>外国判决</span></li>
           <li><a href="/fr/foreign-judgments-in-egypt/" hreflang="fr" lang="fr">Français</a><span>Jugement étranger</span></li>
-          <li class="cur" aria-current="true"><span lang="ru">Русский</span><span>Исполнение решения</span></li>
+          <li class="cur" aria-current="true"><span class="langname" lang="ru">Русский</span><span>Исполнение решения</span></li>
           <li><a href="/es/foreign-judgments-in-egypt/" hreflang="es" lang="es">Español</a><span>Ejecución de sentencia</span></li>
         </ul>
+        </div>
       </div>
 
   <div class="site-foot">

@@ -615,7 +615,10 @@ p:last-child{margin-bottom:0}
 @media(prefers-reduced-motion:reduce){.langbtn .chev,.langpanel{transition:none}}
 
 .payline{margin:16px 0 0;font-size:13.5px;line-height:1.6;letter-spacing:.01em;color:var(--muted)}
-.lang-index{margin-top:clamp(22px,2.6vw,34px)}.lang-index .lbl-sm{display:block;margin-bottom:10px}
+.lang-index{padding:clamp(26px,3vw,38px) 0 clamp(22px,2.6vw,34px);border-top:1px solid var(--rule)}
+.lang-index .lbl-sm{display:block;margin-bottom:10px}
+.lang-index .cur .langname{display:block;font-family:var(--serif);font-size:clamp(18px,1.7vw,21px);line-height:1.25;color:var(--ink);font-weight:600}
+.lang-index .cur .langname::after{content:" ✓";font-size:12px;color:var(--gold)}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LegalService","@id":"https://hussein-shaheen-law.github.io/#legalservice","name":"Hussein Shaheen Law Office","alternateName":"مكتب حسين شاهين للمحاماة","url":"https://hussein-shaheen-law.github.io/","image":"https://hussein-shaheen-law.github.io/assets/img/og-1200x630.jpg","telephone":"+201096674050","email":"husseinshaheenlaw@gmail.com","areaServed":{"@type":"Country","name":"Egipto"},"address":{"@type":"PostalAddress","addressLocality":"Damieta","addressCountry":"EG"},"sameAs":["https://www.linkedin.com/in/hussein-shaheen-law","https://lawzana.com/lawyer/hussein-shaheen-law-office"],"employee":{"@id":"https://hussein-shaheen-law.github.io/#attorney"},"logo":{"@type":"ImageObject","url":"https://hussein-shaheen-law.github.io/assets/img/og-1200x630.jpg","width":1200,"height":630},"contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+201096674050","email":"husseinshaheenlaw@gmail.com","availableLanguage":["en","ar","pl","zh"]}},{"@type":"Person","@id":"https://hussein-shaheen-law.github.io/#attorney","name":"Hussein Refat Shaheen","jobTitle":"Abogado","worksFor":{"@id":"https://hussein-shaheen-law.github.io/#legalservice"},"memberOf":{"@type":"Organization","name":"Egyptian Bar Association","identifier":"353466"},"knowsLanguage":["ar","en"],"url":"https://hussein-shaheen-law.github.io/","telephone":"+201096674050","address":{"@type":"PostalAddress","addressLocality":"Damieta","addressCountry":"EG"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Helwan University"},"sameAs":["https://www.linkedin.com/in/hussein-shaheen-law","https://lawzana.com/lawyer/hussein-shaheen-law-office"]},{"@type":"FAQPage","@id":"https://hussein-shaheen-law.github.io/debt-collection-in-egypt/#faq","url":"https://hussein-shaheen-law.github.io/debt-collection-in-egypt/","mainEntity":[{"@type":"Question","name":"¿Puede el personal del acreedor presentar la reclamación en Egipto?","acceptedAnswer":{"@type":"Answer","text":"No. El artículo 3 de la Ley de la Abogacía 17/1983 dispone que nadie salvo los abogados puede realizar el trabajo de abogado, lo que incluye comparecer por las partes ante los tribunales y las actuaciones relacionadas. El artículo 58 añade que las demandas y las peticiones de orden de pago presentadas ante los juzgados de primera instancia y los tribunales administrativos no se admiten si no están firmadas por un abogado, y que la actuación realizada de otro modo es nula."}},{"@type":"Question","name":"¿Cubre la vía de la orden de pago un cheque impagado?","acceptedAnswer":{"@type":"Answer","text":"El artículo 201 lo cubre en su segundo párrafo: las mismas disposiciones se aplican cuando el tenedor de un título comercial limita su acción al librador, al firmante, al aceptante o a un garante de cualquiera de ellos. Cuando el tenedor quiere perseguir también a otros, se aplican las reglas ordinarias de interposición de la pretensión."}},{"@type":"Question","name":"¿Qué necesita el bufete para empezar?","acceptedAnswer":{"@type":"Answer","text":"Una copia del título, el nombre legal completo del deudor y el domicilio tal como figura en los documentos y cualquier correspondencia o reconocimiento de la deuda. Con ello el bufete responde por escrito con la vía que admite el expediente y sus pasos."}}]},{"@type":"BreadcrumbList","@id":"https://hussein-shaheen-law.github.io/debt-collection-in-egypt/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hussein-shaheen-law.github.io/"},{"@type":"ListItem","position":2,"name":"Cobrar una deuda comercial en Egipto.","item":"https://hussein-shaheen-law.github.io/debt-collection-in-egypt/"}]}]}</script>
 </head><body>
@@ -807,7 +810,10 @@ p:last-child{margin-bottom:0}
     </div>
   </section>
 
+        
+
         <div class="lang-index">
+        <div class="wrap">
         <p class="lbl-sm">También disponible en</p>
         <ul class="guides">
           <li><a href="/debt-collection-in-egypt/" hreflang="en" lang="en">English</a><span>Debt collection</span></li>
@@ -816,8 +822,9 @@ p:last-child{margin-bottom:0}
           <li><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a><span>债务追收</span></li>
           <li><a href="/fr/debt-collection-in-egypt/" hreflang="fr" lang="fr">Français</a><span>Recouvrement</span></li>
           <li><a href="/ru/debt-collection-in-egypt/" hreflang="ru" lang="ru">Русский</a><span>Взыскание долгов</span></li>
-          <li class="cur" aria-current="true"><span lang="es">Español</span><span>Cobro de deudas</span></li>
+          <li class="cur" aria-current="true"><span class="langname" lang="es">Español</span><span>Cobro de deudas</span></li>
         </ul>
+        </div>
       </div>
 
   <div class="site-foot">
